@@ -1,5 +1,6 @@
 .git
 .gitignore
+.github
 __pycache__
 *.pyc
 .pytest_cache
@@ -8,6 +9,10 @@ venv
 env
 .env
 .ipynb_checkpoints
-tests
-README.md
 *.ipynb
+test
+data
+reports
+k8s
+requirements-train.txt
+README.md

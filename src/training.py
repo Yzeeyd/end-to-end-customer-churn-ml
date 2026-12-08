@@ -3,7 +3,7 @@ from sklearn.compose import ColumnTransformer
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.pipeline import Pipeline
-from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score
+from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score, roc_auc_score
 
 import joblib
 import os
@@ -91,6 +91,7 @@ def Train():
     ).astype(int)
 
     # Evaluation
+    print("ROC-AUC  :", roc_auc_score(y_test, y_prob))
     print("Accuracy :", accuracy_score(y_test, y_pred))
     print("Precision:", precision_score(y_test, y_pred))
     print("Recall   :", recall_score(y_test, y_pred))
